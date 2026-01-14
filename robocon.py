@@ -48,7 +48,7 @@ def _calc_line_error(now):
         now[3] * _LINE_WEIGHT[3]
     ) / s
 
-def set_line_pid(kp=0, ki=0, kd=0):
+def set_line_pid(kp=25, ki=0, kd=8):
     """
     kp = ki = kd = 0  -> dùng thuật toán ratio cũ
     PID != 0          -> dùng PID
