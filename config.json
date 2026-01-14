@@ -1,0 +1,19 @@
+{
+    "name": "ROBOCON",
+    "description": "Thư viện khối lệnh bổ sung cho thi đấu Robocon của robot Rover",
+    "libs": [
+        "robocon.py",
+        "gamepad.py",
+        "gamepad_handler.py",
+        "remote_control.py"
+    ],
+    "blocks": [
+        "definition.js"
+    ],
+    "toolbox": "toolbox.xml",
+    "languages": {
+        "en": "languages/en.js",
+        "vi": "languages/vi.js"
+    },
+    "poster": "racing.png"
+}

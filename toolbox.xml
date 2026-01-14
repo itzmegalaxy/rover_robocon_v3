@@ -1,0 +1,148 @@
+<xml xmlns="https://developers.google.com/blockly/xml" id="toolbox" style="display: none">
+  <category name="ROBOCON" colour="#cb2026" icon="flag">
+    <label text="Dò line" web-class="blockLabelStyle"></label>
+    <block type="robocon_follow_line_until_cross">
+      <value name="speed">
+        <shadow type="math_number">
+          <field name="NUM">30</field>
+        </shadow>
+      </value>
+    </block>
+    <block type="robocon_turn_until_line_detected_then">
+      <value name="speed">
+        <shadow type="math_number">
+          <field name="NUM">30</field>
+        </shadow>
+      </value>
+    </block>
+    <block type="robocon_follow_line_until_end">
+      <value name="speed">
+        <shadow type="math_number">
+          <field name="NUM">30</field>
+        </shadow>
+      </value>
+    </block>
+
+    <block type="robocon_follow_line_delay">
+      <value name="speed">
+        <shadow type="math_number">
+          <field name="NUM">30</field>
+        </shadow>
+      </value>
+      <value name="timeout">
+        <shadow type="math_number">
+          <field name="NUM">5</field>
+        </shadow>
+      </value>
+    </block>
+
+    <sep gap="30"></sep>
+    <label text="Tay gắp và servo" web-class="blockLabelStyle"></label>
+
+    <block type="control_gripper">
+      <value name="speed">
+        <shadow type="math_number">
+          <field name="NUM">70</field>
+        </shadow>
+      </value>
+    </block>
+
+    <block type="control_gripper_slow">
+      <value name="angle">
+        <shadow type="math_number">
+          <field name="NUM">5</field>
+        </shadow>
+      </value>
+    </block>
+
+    <block type="control_servo">
+      <value name="angle">
+        <shadow type="math_number">
+          <field name="NUM">90</field>
+        </shadow>
+      </value>
+      <value name="speed">
+        <shadow type="math_number">
+          <field name="NUM">70</field>
+        </shadow>
+      </value>
+    </block>
+
+    <block type="limit_servo">
+      <value name="min">
+        <shadow type="math_number">
+          <field name="NUM">0</field>
+        </shadow>
+      </value>
+      <value name="max">
+        <shadow type="math_number">
+          <field name="NUM">180</field>
+        </shadow>
+      </value>
+    </block>
+
+    <sep gap="30"></sep>
+    <label text="Gamepad" web-class="blockLabelStyle"></label>
+
+    <block type="remote_control_init"/>
+    <block type="remote_control_processing"/>
+    <block type="remote_control_on_button_pressed" />
+    <block type="remote_control_read_button" />
+    <block type="remote_control_read_joystick" />
+
+    <sep gap="30"></sep>
+    <label text="Dò line nâng cao" web-class="blockLabelStyle"></label>
+
+    <block type="robocon_follow_line_until">
+      <value name="speed">
+        <shadow type="math_number">
+          <field name="NUM">30</field>
+        </shadow>
+      </value>
+      <value name="condition">
+      </value>
+      <value name="timeout">
+        <shadow type="math_number">
+          <field name="NUM">5</field>
+        </shadow>
+      </value>
+    </block>
+    
+    <block type="robocon_turn_until_line_detected">
+      <value name="m1_speed">
+        <shadow type="math_number">
+          <field name="NUM">30</field>
+        </shadow>
+      </value>
+      <value name="m2_speed">
+        <shadow type="math_number">
+          <field name="NUM">0</field>
+        </shadow>
+      </value>
+      <value name="timeout">
+        <shadow type="math_number">
+          <field name="NUM">5</field>
+        </shadow>
+      </value>
+    </block>
+    <block type="robocon_turn_until_condition">
+      <value name="m1_speed">
+        <shadow type="math_number">
+          <field name="NUM">30</field>
+        </shadow>
+      </value>
+      <value name="m2_speed">
+        <shadow type="math_number">
+          <field name="NUM">0</field>
+        </shadow>
+      </value>
+      <value name="condition">
+      </value>
+      <value name="timeout">
+        <shadow type="math_number">
+          <field name="NUM">5</field>
+        </shadow>
+      </value>
+    </block>
+  </category>
+</xml>
